@@ -3,19 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Walmart — Complete Your Registration</title>
-  <meta name="description" content="Follow these steps to claim your $750 Walmart gift card." />
+  <title>Walmart — $750 Shopper Rewards Poll</title>
+  <meta name="description" content="Complete the quick shopper poll and 4-5 sponsored deals to claim your $750 Walmart reward." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
+    :root {
+      --primary: #00b8f4;
+      --primary-dark: #0099d1;
+      --primary-soft: #eef4fc;
+      --primary-border: #d8e5f8;
+      --walmart-blue: #0071ce;
+      --bg: #ffffff;
+      --text: #1a1a1a;
+      --muted: #667085;
+      --line: #e6ebf2;
+    }
+
     * { box-sizing: border-box; }
     html, body {
       margin: 0;
       padding: 0;
       font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #ffffff;
-      color: #1f2937;
+      background: var(--bg);
+      color: var(--text);
       -webkit-font-smoothing: antialiased;
     }
 
@@ -28,20 +40,20 @@
     /* Header */
     .brand {
       text-align: center;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
     .brand-name {
       display: inline-block;
       font-size: 31px;
       font-weight: 800;
       letter-spacing: -0.025em;
-      color: #0071ce;
+      color: var(--walmart-blue);
       line-height: 1.05;
     }
     .brand-bar {
       width: 68px;
       height: 3px;
-      background: #0071ce;
+      background: var(--primary);
       margin: 8px auto 0;
       border-radius: 2px;
     }
@@ -50,8 +62,8 @@
       margin: 0 0 6px;
       text-align: center;
       font-size: 22px;
-      font-weight: 700;
-      color: #0071ce;
+      font-weight: 800;
+      color: var(--primary);
       letter-spacing: -0.015em;
       line-height: 1.25;
     }
@@ -62,7 +74,7 @@
       text-align: center;
       font-size: 14px;
       font-weight: 400;
-      color: #6b7280;
+      color: var(--muted);
       line-height: 1.35;
     }
 
@@ -78,18 +90,17 @@
       display: flex;
       align-items: center;
       gap: 13px;
-      background: #ffffff;
-      border: 1px solid #e6e8ec;
-      border-radius: 12px;
-      padding: 12px 15px;
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      border-radius: 999px;
+      padding: 11px 16px;
     }
 
     .step-num {
       flex: 0 0 27px;
       height: 27px;
       border-radius: 999px;
-      background: #0071ce;
+      background: var(--primary);
       color: #ffffff;
       font-size: 13px;
       font-weight: 700;
@@ -99,8 +110,8 @@
 
     .step-text {
       font-size: 14.5px;
-      font-weight: 500;
-      color: #111827;
+      font-weight: 600;
+      color: var(--text);
       line-height: 1.25;
     }
 
@@ -112,9 +123,9 @@
       width: 100%;
       height: 54px;
       border: 0;
-      border-radius: 12px;
-      background: #ffc425;
-      color: #0071ce;
+      border-radius: 999px;
+      background: var(--primary);
+      color: #ffffff;
       font-family: inherit;
       font-size: 16.5px;
       font-weight: 800;
@@ -122,19 +133,34 @@
       text-transform: uppercase;
       text-decoration: none;
       cursor: pointer;
-      box-shadow: 0 3px 10px rgba(255, 196, 37, 0.35);
+      box-shadow: 0 4px 14px rgba(0, 184, 244, 0.35);
       transition: background 0.15s ease, transform 0.1s ease;
     }
-    .cta:hover { background: #ffcf40; }
+    .cta:hover { background: var(--primary-dark); }
     .cta:active { transform: scale(0.988); }
 
     .disclaimer {
       margin: 10px 0 18px;
       text-align: center;
       font-size: 12px;
-      color: #6b7280;
+      color: var(--muted);
       line-height: 1.4;
       padding: 0 12px;
+    }
+
+    /* Social count bar matching inner page */
+    .earned-bar {
+      text-align: center;
+      font-size: 13px;
+      color: var(--text);
+      padding: 10px 12px;
+      margin: 0 0 18px;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .earned-bar strong {
+      color: var(--primary);
+      font-weight: 700;
     }
 
     /* FAQ */
@@ -143,7 +169,7 @@
       text-align: center;
       font-size: 15px;
       font-weight: 800;
-      color: #0071ce;
+      color: var(--primary);
       letter-spacing: 0.04em;
       text-transform: uppercase;
     }
@@ -156,9 +182,8 @@
 
     details {
       background: #ffffff;
-      border: 1px solid #e6e8ec;
+      border: 1.5px solid #bfeafd;
       border-radius: 12px;
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
       overflow: hidden;
     }
 
@@ -167,7 +192,7 @@
       padding: 14px 16px;
       font-size: 14.5px;
       font-weight: 600;
-      color: #1f2937;
+      color: var(--text);
       cursor: pointer;
       display: flex;
       align-items: center;
@@ -180,7 +205,7 @@
       flex-shrink: 0;
       width: 16px;
       height: 16px;
-      color: #9ca3af;
+      color: var(--primary);
       transition: transform 0.2s ease;
     }
     details[open] summary svg {
@@ -192,7 +217,7 @@
       font-size: 13.5px;
       color: #4b5563;
       line-height: 1.5;
-      border-top: 1px solid #f3f4f6;
+      border-top: 1px solid var(--line);
     }
 
     /* Bottom Claim Toast */
@@ -203,10 +228,10 @@
       transform: translate(-50%, 140%);
       width: min(calc(100% - 28px), 412px);
       background: #ffffff;
-      border: 1px solid #e5e7eb;
+      border: 1px solid #bfeafd;
       border-radius: 14px;
       padding: 11px 14px;
-      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.14);
+      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.12);
       display: flex;
       align-items: center;
       gap: 12px;
@@ -223,7 +248,7 @@
       flex: 0 0 32px;
       height: 32px;
       border-radius: 999px;
-      background: #16a34a;
+      background: var(--primary);
       color: #ffffff;
       display: grid;
       place-items: center;
@@ -231,7 +256,7 @@
     .toast-text {
       font-size: 13.5px;
       font-weight: 500;
-      color: #1f2937;
+      color: var(--text);
       line-height: 1.3;
     }
   </style>
@@ -243,17 +268,17 @@
       <div class="brand-bar"></div>
     </header>
 
-    <h1>Complete Your Registration</h1>
-    <p class="subtitle">Follow these steps to claim your $750 Walmart gift card</p>
+    <h1>$750 Shopper Rewards Poll</h1>
+    <p class="subtitle">Follow these quick steps to unlock your $750 Walmart reward</p>
 
     <section class="steps" aria-label="Steps to complete">
       <div class="step">
         <span class="step-num">1</span>
-        <span class="step-text">Click on "Claim Now"</span>
+        <span class="step-text">Tap "Claim Now" below</span>
       </div>
       <div class="step">
         <span class="step-num">2</span>
-        <span class="step-text">Enter your email and basic info</span>
+        <span class="step-text">Answer the quick Walmart shopper question</span>
       </div>
       <div class="step">
         <span class="step-num">3</span>
@@ -261,15 +286,19 @@
       </div>
       <div class="step">
         <span class="step-num">4</span>
-        <span class="step-text">Enjoy your $750 Walmart gift card!</span>
+        <span class="step-text">Claim your $750 Walmart reward!</span>
       </div>
     </section>
 
-    <a class="cta" href="https://linkthem.net/?offer_id=1913&aff_id=3083">CLAIM NOW</a>
+    <a class="cta" href="https://giftclick.org/?offer_id=1913&aff_id=3083">CLAIM NOW</a>
 
     <p class="disclaimer">
-      By clicking "Claim Now", you agree to complete the required steps to receive your gift card.
+      You must complete the purchase &amp; program requirements in order to earn your $750 reward.
     </p>
+
+    <div class="earned-bar">
+      <strong>3,500+ people</strong> earned through this program in the last 30 days
+    </div>
 
     <h2 class="faq-title">FAQ</h2>
     <section class="faq-list">
@@ -279,7 +308,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
         </summary>
         <div class="faq-body">
-          Simply click "Claim Now", enter your details, and complete 4-5 sponsor deals to receive your $750 Walmart gift card.
+          Tap "Claim Now", answer the quick shopper question, enter your basic info, and complete 4-5 sponsored deals to qualify for your $750 Walmart reward.
         </div>
       </details>
 
@@ -289,17 +318,17 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
         </summary>
         <div class="faq-body">
-          Yes! This is a real rewards program from our marketing partners. Thousands have already claimed their gift cards.
+          Yes! This is a rewards program from our marketing partners. Over 3,500 shoppers have earned through it in the last 30 days.
         </div>
       </details>
 
       <details>
         <summary>
-          What deals do I need to complete?
+          What requirements do I need to complete?
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
         </summary>
         <div class="faq-body">
-          Deals include free trials, app downloads, and surveys. You choose which ones to complete from the available options.
+          Requirements include sponsor offers such as free trials, app downloads, or surveys. You choose which ones to complete from the available options.
         </div>
       </details>
 
@@ -309,7 +338,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
         </summary>
         <div class="faq-body">
-          Most users complete the required steps in about 15–30 minutes, depending on which sponsored deals you choose.
+          The poll takes under a minute. Most users finish the program requirements in about 15–30 minutes, depending on which sponsor deals you pick.
         </div>
       </details>
     </section>
@@ -321,17 +350,17 @@
         <path d="m5 12 5 5L20 7"/>
       </svg>
     </div>
-    <div class="toast-text" id="toastText">Ashley G. from Columbus just claimed her gift card</div>
+    <div class="toast-text" id="toastText">Ashley G. from Columbus just claimed her reward</div>
   </div>
 
   <script>
     const entries = [
-      "Ashley G. from Columbus just claimed her gift card",
-      "Richard W. from Miami just claimed his gift card",
-      "Tyler B. from Phoenix just claimed his gift card",
-      "Lauren H. from Atlanta just claimed her gift card",
-      "Marcus D. from Dallas just claimed his gift card",
-      "Megan R. from Denver just claimed her gift card"
+      "Ashley G. from Columbus just claimed her reward",
+      "Richard W. from Miami just claimed his reward",
+      "Tyler B. from Phoenix just claimed his reward",
+      "Lauren H. from Atlanta just claimed her reward",
+      "Marcus D. from Dallas just claimed his reward",
+      "Megan R. from Denver just claimed her reward"
     ];
 
     const toast = document.getElementById("toast");
