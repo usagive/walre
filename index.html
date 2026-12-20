@@ -9,67 +9,60 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
-    :root {
-      --bg: #f6f8fb;
-      --card: #ffffff;
-      --blue: #0071ce;
-      --blue-dark: #005ca8;
-      --yellow: #ffc220;
-      --yellow-hover: #ffcb3d;
-      --text: #1f2937;
-      --muted: #6b7280;
-      --border: #e5e7eb;
-      --green: #16a34a;
-      --shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
-    }
-
     * { box-sizing: border-box; }
     html, body {
       margin: 0;
       padding: 0;
       font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
+      background: #ffffff;
+      color: #1f2937;
       -webkit-font-smoothing: antialiased;
     }
 
     .wrap {
       max-width: 440px;
       margin: 0 auto;
-      padding: 26px 16px 96px;
+      padding: 28px 18px 92px;
     }
 
     /* Header */
     .brand {
       text-align: center;
-      margin-bottom: 22px;
+      margin-bottom: 24px;
     }
     .brand-name {
       display: inline-block;
-      font-size: 32px;
+      font-size: 31px;
       font-weight: 800;
-      letter-spacing: -0.03em;
-      color: var(--blue);
-      line-height: 1.1;
-      padding-bottom: 8px;
-      border-bottom: 3px solid var(--blue);
+      letter-spacing: -0.025em;
+      color: #0071ce;
+      line-height: 1.05;
+    }
+    .brand-bar {
+      width: 68px;
+      height: 3px;
+      background: #0071ce;
+      margin: 9px auto 0;
+      border-radius: 2px;
     }
 
     h1 {
-      margin: 0 0 6px;
+      margin: 0 0 8px;
       text-align: center;
       font-size: 22px;
       font-weight: 700;
-      color: var(--blue);
+      color: #0071ce;
       letter-spacing: -0.015em;
+      line-height: 1.25;
     }
 
     .subtitle {
-      max-width: 310px;
-      margin: 0 auto 24px;
+      margin: 0 auto 22px;
+      max-width: 340px;
       text-align: center;
       font-size: 14px;
-      color: var(--muted);
+      font-weight: 400;
+      color: #6b7280;
       line-height: 1.4;
     }
 
@@ -77,26 +70,26 @@
     .steps {
       display: flex;
       flex-direction: column;
-      gap: 13px;
+      gap: 12px;
       margin-bottom: 22px;
     }
 
     .step {
       display: flex;
       align-items: center;
-      gap: 13px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 15px 18px;
-      box-shadow: var(--shadow);
+      gap: 14px;
+      background: #ffffff;
+      border: 1px solid #e6e8ec;
+      border-radius: 12px;
+      padding: 14px 16px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
     }
 
     .step-num {
       flex: 0 0 28px;
       height: 28px;
-      border-radius: 50%;
-      background: var(--blue);
+      border-radius: 999px;
+      background: #0071ce;
       color: #ffffff;
       font-size: 13px;
       font-weight: 700;
@@ -114,40 +107,40 @@
     /* Primary CTA */
     .cta {
       width: 100%;
-      height: 58px;
+      height: 56px;
       border: 0;
       border-radius: 12px;
-      background: var(--yellow);
-      color: var(--blue);
+      background: #ffc425;
+      color: #0071ce;
       font-family: inherit;
-      font-size: 17px;
+      font-size: 16.5px;
       font-weight: 800;
-      letter-spacing: 0.03em;
+      letter-spacing: 0.04em;
       text-transform: uppercase;
       cursor: pointer;
-      box-shadow: 0 4px 12px rgba(255, 194, 32, 0.35);
+      box-shadow: 0 3px 10px rgba(255, 196, 37, 0.35);
       transition: background 0.15s ease, transform 0.1s ease;
     }
-    .cta:hover { background: var(--yellow-hover); }
-    .cta:active { transform: scale(0.985); }
+    .cta:hover { background: #ffcf40; }
+    .cta:active { transform: scale(0.988); }
 
     .disclaimer {
-      margin: 12px 0 22px;
+      margin: 12px 0 24px;
       text-align: center;
-      font-size: 11.5px;
-      color: var(--muted);
+      font-size: 12px;
+      color: #6b7280;
       line-height: 1.45;
-      padding: 0 8px;
+      padding: 0 12px;
     }
 
     /* FAQ */
     .faq-title {
-      margin: 0 0 12px;
+      margin: 0 0 14px;
       text-align: center;
       font-size: 15px;
       font-weight: 800;
-      color: var(--blue);
-      letter-spacing: 0.03em;
+      color: #0071ce;
+      letter-spacing: 0.04em;
       text-transform: uppercase;
     }
 
@@ -158,10 +151,10 @@
     }
 
     details {
-      background: var(--card);
-      border: 1px solid var(--border);
+      background: #ffffff;
+      border: 1px solid #e6e8ec;
       border-radius: 12px;
-      box-shadow: var(--shadow);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
       overflow: hidden;
     }
 
@@ -207,8 +200,8 @@
       width: min(calc(100% - 28px), 412px);
       background: #ffffff;
       border: 1px solid #e5e7eb;
-      border-radius: 12px;
-      padding: 11px 14px;
+      border-radius: 14px;
+      padding: 12px 14px;
       box-shadow: 0 10px 26px rgba(15, 23, 42, 0.14);
       display: flex;
       align-items: center;
@@ -225,8 +218,8 @@
     .toast-check {
       flex: 0 0 32px;
       height: 32px;
-      border-radius: 50%;
-      background: var(--green);
+      border-radius: 999px;
+      background: #16a34a;
       color: #ffffff;
       display: grid;
       place-items: center;
@@ -243,6 +236,7 @@
   <main class="wrap">
     <header class="brand">
       <div class="brand-name">Walmart</div>
+      <div class="brand-bar"></div>
     </header>
 
     <h1>Complete Your Registration</h1>
@@ -278,7 +272,7 @@
       <details>
         <summary>
           How does this work?
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 9 6 6 6-6"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
         </summary>
         <div class="faq-body">
           Simply click "Claim Now", enter your details, and complete 4-5 sponsor deals to receive your $750 Walmart gift card.
@@ -288,7 +282,7 @@
       <details>
         <summary>
           Is this offer legitimate?
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 9 6 6 6-6"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
         </summary>
         <div class="faq-body">
           Yes! This is a real rewards program from our marketing partners. Thousands have already claimed their gift cards.
@@ -298,7 +292,7 @@
       <details>
         <summary>
           What deals do I need to complete?
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 9 6 6 6-6"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
         </summary>
         <div class="faq-body">
           Deals include free trials, app downloads, and surveys. You choose which ones to complete from the available options.
@@ -308,7 +302,7 @@
       <details>
         <summary>
           How long does it take?
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 9 6 6 6-6"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
         </summary>
         <div class="faq-body">
           Most users complete the required steps in about 15–30 minutes, depending on which sponsored deals you choose.
@@ -323,7 +317,7 @@
         <path d="m5 12 5 5L20 7"/>
       </svg>
     </div>
-    <div class="toast-text" id="toastText">Richard W. from Miami just claimed his gift card</div>
+    <div class="toast-text" id="toastText">Ashley G. from Columbus just claimed her gift card</div>
   </div>
 
   <script>
@@ -338,11 +332,11 @@
     });
 
     const entries = [
+      "Ashley G. from Columbus just claimed her gift card",
       "Richard W. from Miami just claimed his gift card",
-      "Ashley M. from Dallas just claimed her gift card",
       "Tyler B. from Phoenix just claimed his gift card",
       "Lauren H. from Atlanta just claimed her gift card",
-      "Marcus D. from Columbus just claimed his gift card",
+      "Marcus D. from Dallas just claimed his gift card",
       "Megan R. from Denver just claimed her gift card"
     ];
 
@@ -370,7 +364,7 @@
       }, 4200);
     }
 
-    setTimeout(showToast, 1500);
+    setTimeout(showToast, 1400);
   </script>
 </body>
 </html>
